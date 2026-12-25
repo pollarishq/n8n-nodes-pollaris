@@ -6,6 +6,10 @@
 
 In n8n, **Settings → Community nodes → Install**, then enter `n8n-nodes-pollaris`.
 
+n8n 3 and newer only installs packages n8n has verified, and this one is not verified yet. Until
+then, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on your own n8n server. It is not available on
+n8n Cloud yet.
+
 ## Nodes
 
 **Pollaris Trigger** starts a workflow when a response of one form is completed, updated or
