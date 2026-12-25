@@ -1,11 +1,10 @@
 # n8n-nodes-pollaris
 
 [n8n](https://n8n.io) community nodes for [Pollaris](https://pollaris.cc) forms.
-**Not yet published to npm.**
 
 ## Install
 
-Once published: in n8n, **Settings → Community nodes → Install**, then enter `n8n-nodes-pollaris`.
+In n8n, **Settings → Community nodes → Install**, then enter `n8n-nodes-pollaris`.
 
 ## Nodes
 

@@ -18,9 +18,8 @@ GitHub Actions publishes to npm, with provenance, when a version tag is pushed.
 
 1. On npmjs.com, package **Settings → Trusted publisher**: add GitHub Actions with this
    repository, workflow `release.yml` and environment `npm`. Then delete the token and the secret.
-2. Remove "Not yet published to npm" from the README.
-3. Run `npx @n8n/scan-community-package n8n-nodes-pollaris`.
-4. Submit the package in the
+2. Run `npx @n8n/scan-community-package n8n-nodes-pollaris`.
+3. Submit the package in the
    [n8n Creator Portal](https://docs.n8n.io/connect/create-nodes/deploy-your-node/submit-community-nodes)
    to have it [verified](https://docs.n8n.io/connect/create-nodes/build-your-node/reference/verification-guidelines),
    which makes it installable on n8n Cloud.
